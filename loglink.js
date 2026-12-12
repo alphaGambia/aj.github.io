@@ -4,8 +4,8 @@ window.onload= function(){
            var welcomeHeading =  '<h3>'+ 'Sign into DataFOCUS Ltd' + '</h3>';
             
             var formCharacter = '<div class="loginDesign">' +
-                '<input type="text" placeholder="'+ '<imgae src="aa">' 
-                +' User ID">'+
+                 '<img src="user.png" alt="user" style="width: 20px; padding: 10px"/>'+
+                '<input type="text" placeholder=" User ID">'+
                 '<input type="password" placeholder="Password">';
                 formCharacter+= '</div>';
                 var buttonField = '<div class="buttonFields">'+
